@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CipherHealth Executive Impact Report</title>
+    <style>
+        :root {
+            --cipher-blue: #003366;
+            --cipher-light-blue: #00a0d2;
+            --success-green: #28a745;
+            --text-dark: #333;
+            --bg-gray: #f4f7f9;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-gray);
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .one-pager {
+            background: white;
+            width: 850px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-top: 10px solid var(--cipher-blue);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--cipher-blue);
+        }
+
+        .report-title {
+            text-align: right;
+            color: var(--cipher-light-blue);
+            font-weight: 600;
+        }
+
+        .hero-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .hero-section h1 {
+            color: var(--cipher-blue);
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .stat-card {
+            background: #f8fbff;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #e1e8ed;
+        }
+
+        .stat-value {
+            font-size: 36px;
+            font-weight: bold;
+            color: var(--success-green);
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .impact-columns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        h3 {
+            color: var(--cipher-blue);
+            border-left: 4px solid var(--cipher-light-blue);
+            padding-left: 10px;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+        }
+
+        li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--cipher-light-blue);
+            font-weight: bold;
+        }
+
+        .cta-box {
+            margin-top: 40px;
+            background: var(--cipher-blue);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .cta-box h2 {
+            margin: 0 0 10px 0;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #888;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="one-pager">
+    <header>
+        <div class="logo">CipherHealth</div>
+        <div class="report-title">EXECUTIVE IMPACT SUMMARY</div>
+    </header>
+
+    <section class="hero-section">
+        <h1>Transforming Patient Experience through CipherRounds</h1>
+        <p>A Data-Driven Review of Performance Gains at <strong>[Hospital Name]</strong></p>
+    </section>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-value">+3-5 Pts</div>
+            <div class="stat-label">HCAHPS Nurse Communication</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">+4 Pts</div>
+            <div class="stat-label">Avg. Responsiveness Increase</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">92%</div>
+            <div class="stat-label">Issue Resolution Rate</div>
+        </div>
+    </div>
+
+    <div class="impact-columns">
+        <div class="column">
+            <h3>Operational Excellence</h3>
+            <ul>
+                <li><strong>Proactive Service Recovery:</strong> Immediate alerts allow leadership to address patient concerns before discharge.</li>
+                <li><strong>Nursing Efficiency:</strong> Standardized digital rounding reduces manual documentation time.</li>
+                <li><strong>Actionable Insights:</strong> Real-time dashboards provide CNOs and Quality leads with trend data by unit and shift.</li>
+            </ul>
+        </div>
+        <div class="column">
+            <h3>Why Expand?</h3>
+            <ul>
+                <li><strong>Scaling Success:</strong> Apply the proven CipherRounds framework to Ambulatory and Emergency settings.</li>
+                <li><strong>Unified Longitudinal View:</strong> Connect inpatient rounding with post-discharge outreach for a total "Population Health" view.</li>
+                <li><strong>Clinical Quality:</strong> Integrate Fall Risk and Med Safety protocols directly into the rounding workflow.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="cta-box">
+        <h2>Ready to Drive the Next Level of Patient Excellence?</h2>
+        <p>Let's discuss scaling these outcomes across the entire health system.</p>
+    </div>
+
+    <footer>
+        Data represents internal performance metrics since CipherRounds implementation. Prepared for Executive Leadership.
+    </footer>
+</div>
+
+</body>
+</html>
